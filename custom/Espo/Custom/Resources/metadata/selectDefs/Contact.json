@@ -1,0 +1,6 @@
+{
+    "boolFilterClassNameMap": {
+        "hasPhone": "Espo\\Custom\\Classes\\Select\\Contact\\BoolFilters\\HasPhone"
+    }
+}
+

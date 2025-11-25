@@ -1,0 +1,12 @@
+{
+    "labels": {
+        "findContacts": "Find Contacts"
+    },
+    "messages": {
+        "findContactsNoEmail": "This lead does not have an email address.",
+        "findContactsNoMatches": "No contacts found with the email \"{email}\".",
+        "findContactsResult": "{count} contact(s) found: {list}.",
+        "findContactsError": "Unable to search contacts right now. Please try again."
+    }
+}
+
