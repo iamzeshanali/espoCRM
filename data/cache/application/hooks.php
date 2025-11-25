@@ -1,6 +1,16 @@
 <?php
 return [
   'Account' => [
+    'afterSave' => [
+      0 => [
+        'className' => 'Espo\\Custom\\Hooks\\Account\\Description',
+        'order' => 9
+      ],
+      1 => [
+        'className' => 'Espo\\Modules\\Crm\\Hooks\\Account\\TargetList',
+        'order' => 9
+      ]
+    ],
     'afterRelate' => [
       0 => [
         'className' => 'Espo\\Modules\\Crm\\Hooks\\Account\\Contacts',
@@ -10,12 +20,6 @@ return [
     'afterUnrelate' => [
       0 => [
         'className' => 'Espo\\Modules\\Crm\\Hooks\\Account\\Contacts',
-        'order' => 9
-      ]
-    ],
-    'afterSave' => [
-      0 => [
-        'className' => 'Espo\\Modules\\Crm\\Hooks\\Account\\TargetList',
         'order' => 9
       ]
     ]

@@ -328,8 +328,8 @@ return [
     0 => 'youtube.com',
     1 => 'google.com'
   ],
-  'cacheTimestamp' => 1764093264,
-  'microtime' => 1764093264.684388,
+  'cacheTimestamp' => 1764094233,
+  'microtime' => 1764094233.790922,
   'siteUrl' => 'http://crm.local',
   'fullTextSearchMinLength' => 4,
   'appTimestamp' => 1764088702
